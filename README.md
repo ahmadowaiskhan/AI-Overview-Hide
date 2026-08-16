@@ -2,6 +2,8 @@
 
 A simple Chrome extension that hides Google's **AI Overview** from search results using `display: none`.
 
+> This AI takes the blogger jobs, and now I take the AI jobs.
+
 ## How it works
 
 - Injects CSS rules (`display: none !important`) scoped under `html.ai-overview-hide` targeting Google's known AI Overview containers (`.YzCcne`, `div[data-ai-answer-content]`, `#m-x-content`, and structural fallbacks for the "Learn more" link).
