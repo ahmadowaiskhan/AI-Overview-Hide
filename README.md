@@ -23,7 +23,7 @@ A simple Chrome extension that hides Google's **AI Overview** from search result
 | `manifest.json` | Manifest V3 configuration |
 | `content.js` | CSS injection + DOM scanner |
 | `popup.html` / `popup.js` / `popup.css` | On/off toggle popup |
-| `icon*.png` | Extension icons |
+| `icon*.png` | Extension icons (`icons/` folder) |
 
 ## Note
 
