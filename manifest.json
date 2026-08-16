@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "AI Overview Hide",
+  "version": "1.0.0",
+  "description": "Hides Google's AI Overview from search results using display:none.",
+  "permissions": ["storage"],
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.google.com/*",
+        "*://*.google.co.in/*",
+        "*://*.google.co.uk/*",
+        "*://*.google.ca/*",
+        "*://*.google.com.au/*",
+        "*://*.google.de/*",
+        "*://*.google.fr/*",
+        "*://*.google.es/*",
+        "*://*.google.it/*",
+        "*://*.google.nl/*",
+        "*://*.google.jp/*",
+        "*://*.google.com.br/*",
+        "*://*.google.com.mx/*",
+        "*://*.google.co.kr/*",
+        "*://*.google.ru/*",
+        "*://*.google.com.tr/*",
+        "*://*.google.co.id/*",
+        "*://*.google.co.th/*",
+        "*://*.google.co.za/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Overview Hide",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  }
+}
